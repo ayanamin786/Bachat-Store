@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #080808;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink font-sans text-white antialiased;
+  }
+  ::selection {
+    background: #ffd400;
+    color: #080808;
+  }
+  :focus-visible {
+    outline: 2px solid #ffd400;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
+  }
+  .display {
+    @apply font-display uppercase leading-[0.92] tracking-tight;
+  }
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.25em] text-accent;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-4 text-sm font-bold uppercase tracking-widest transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-accent {
+    @apply btn bg-accent text-ink hover:bg-white;
+  }
+  .btn-light {
+    @apply btn bg-white text-ink hover:bg-accent;
+  }
+  .btn-outline {
+    @apply btn border border-white text-white hover:bg-white hover:text-ink;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-white hover:text-ink;
+  }
+  .text-outline {
+    -webkit-text-stroke: 1.5px currentColor;
+    color: transparent;
+  }
+  .skeleton {
+    @apply relative overflow-hidden bg-line/60;
+  }
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/10 to-transparent;
+    animation: shimmer 1.4s infinite;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
