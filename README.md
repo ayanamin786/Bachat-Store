@@ -1,6 +1,6 @@
-# BOLD. - Premium E-commerce Storefront
+# Bachat. - Premium E-commerce Storefront
 
-A bold, editorial-style fashion and lifestyle store built with **Next.js 15 (App Router)**, **JavaScript**, **Tailwind CSS**, **Axios**, **React Context** and **Stripe Checkout**. Product data comes from the [FakeStore API](https://fakestoreapi.com/products). There is no database and no login: customers shop as guests, and the cart and wishlist live in `localStorage`.
+A Bachat, editorial-style fashion and lifestyle store built with **Next.js 15 (App Router)**, **JavaScript**, **Tailwind CSS**, **Axios**, **React Context** and **Stripe Checkout**. Product data comes from the [FakeStore API](https://fakestoreapi.com/products). There is no database and no login: customers shop as guests, and the cart and wishlist live in `localStorage`.
 
 ## Requirements
 
@@ -10,7 +10,7 @@ A bold, editorial-style fashion and lifestyle store built with **Next.js 15 (App
 ## Install and run
 
 ```bash
-cd bold-commerce
+cd Bachat-commerce
 npm install
 cp .env.example .env.local      # Windows: copy .env.example .env.local
 # edit .env.local and add your Stripe keys (see below)
@@ -78,7 +78,7 @@ Shipping: flat $9.99, free for subtotals of $100 or more (`src/lib/shipping.js`,
 ## Folder structure
 
 ```
-bold-commerce/
+Bachat-commerce/
 ├── .env.example
 ├── jsconfig.json                 # "@/..." import alias
 ├── next.config.mjs
